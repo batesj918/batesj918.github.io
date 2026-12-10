@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Studio — Justin Bates</title>
+<meta name="description" content="Three faceless, fully animated YouTube channels I run with Claude Code and Remotion: hobby science, the money behind everyday purchases, and a preschool show.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Justin Bates</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#work" class="nav-link">Work</a></li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      <li><a href="assets/Justin-Bates-Resume.pdf" class="nav-link nav-cta" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="project-hero">
+    <div class="container">
+      <a href="index.html#work" class="back-link">← All projects</a>
+      <div class="card-meta"><span class="status live">Publishing</span><span class="category">Content · automation</span></div>
+      <h1>YouTube Studio — Three Animated Channels</h1>
+      <p class="lede">Three faceless, fully animated YouTube channels I run with Claude Code and Remotion: hobby science, the money behind everyday purchases, and a preschool show.</p>
+      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Solo: research, script, voice, build, publish</dd></div><div class="fact"><dt>Status</dt><dd>Publishing since Nov 2026</dd></div><div class="fact"><dt>Channels</dt><dd>Learn To Hobby · Who Really Gets Paid · Tiny Animal Time</dd></div><div class="fact"><dt>Output</dt><dd>13 long videos + 38 Shorts</dd></div></dl>
+
+      <div class="gallery" data-gallery>
+        <div class="gallery-main"><div class="backdrop"></div><img src="assets/shots/yt-lth-aquarium.jpg" alt="Learn To Hobby thumbnail: Why new fish die in a clean tank"></div>
+        <p class="gallery-caption">Learn To Hobby: the hidden science of your hobby. First long video: why new fish die in a clean tank.</p>
+      <div class="gallery-thumbs"><button class="gallery-thumb is-active" aria-pressed="true" aria-label="Learn To Hobby thumbnail: Why new fish die in a clean tank" data-src="assets/shots/yt-lth-aquarium.jpg" data-alt="Learn To Hobby thumbnail: Why new fish die in a clean tank" data-caption="Learn To Hobby: the hidden science of your hobby. First long video: why new fish die in a clean tank."><img src="assets/shots/yt-lth-aquarium.jpg" alt="" loading="lazy"></button><button class="gallery-thumb" aria-pressed="false" aria-label="Learn To Hobby thumbnail: sour vs bitter coffee" data-src="assets/shots/yt-lth-coffee.jpg" data-alt="Learn To Hobby thumbnail: sour vs bitter coffee" data-caption="Learn To Hobby: why the same beans brew sour one day and bitter the next."><img src="assets/shots/yt-lth-coffee.jpg" alt="" loading="lazy"></button><button class="gallery-thumb" aria-pressed="false" aria-label="Who Really Gets Paid thumbnail: Costco" data-src="assets/shots/yt-money-costco.jpg" data-alt="Who Really Gets Paid thumbnail: Costco" data-caption="Who Really Gets Paid: the money behind everyday things, told by a stick-figure cast."><img src="assets/shots/yt-money-costco.jpg" alt="" loading="lazy"></button><button class="gallery-thumb" aria-pressed="false" aria-label="Who Really Gets Paid chart scene: where a $10 receipt goes" data-src="assets/shots/yt-money-chart.jpg" data-alt="Who Really Gets Paid chart scene: where a $10 receipt goes" data-caption="Every figure on screen comes from a filing or a dated price check, like this Dollar General 10-K receipt breakdown."><img src="assets/shots/yt-money-chart.jpg" alt="" loading="lazy"></button><button class="gallery-thumb" aria-pressed="false" aria-label="Tiny Animal Time thumbnail: Animal Sounds" data-src="assets/shots/yt-tat-sounds.jpg" data-alt="Tiny Animal Time thumbnail: Animal Sounds" data-caption="Tiny Animal Time: a 3D preschool show for ages 2–4, one learning goal per episode."><img src="assets/shots/yt-tat-sounds.jpg" alt="" loading="lazy"></button><button class="gallery-thumb" aria-pressed="false" aria-label="Tiny Animal Time thumbnail: Big and Small" data-src="assets/shots/yt-tat-bigsmall.jpg" data-alt="Tiny Animal Time thumbnail: Big and Small" data-caption="Big and Small, the first episode built end to end in Claude Code, in a single render."><img src="assets/shots/yt-tat-bigsmall.jpg" alt="" loading="lazy"></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section">
+    <div class="container story">
+      <div>
+        <h2>The challenge</h2>
+        <p>I wanted to find out whether one person could run several good channels without filming anything, without cutting corners on accuracy, and without every video eating a weekend.</p>
+        <h2 style="margin-top:26px">What I built</h2>
+        <p>Every video is code. Scripts are researched against sources and locked before anything is built. Narration is my own cloned voice (a TTS narrator for the kids' show), and Claude Code builds the visuals, captions, charts and audio mix in <strong>Remotion</strong>, then renders them.</p><p>Every video passes the same gates: script review, a fresh-eyes review of stills, an automated QC check (loudness, format, length), a Gemini watch, and my own final watch before it is scheduled. A time log records every step, so I can see where the hours go and cut them.</p><p>A small ops layer ties the channels together. A nightly task links every Short to its long video, a daily task cross-posts Money Shorts to Instagram and Facebook as Reels, and a Studio HQ dashboard shows where each video left off.</p>
+      </div>
+      <div>
+        <h2>Results</h2>
+        <ul class="results"><li><strong>13 long videos and 38 Shorts</strong> published or scheduled across 3 channels, starting 8 Nov 2026.</li><li><strong>One render instead of five.</strong> Building a full Tiny Animal Time episode in Claude Code took under 3 hours of logged hands-on time from script to scheduled. Episode 1 needed five renders.</li><li><strong>Sourced numbers.</strong> Money videos re-check prices on render day with dated screenshots, and Learn To Hobby held a Short until a peer-reviewed source backed its claim.</li></ul>
+        <h2 style="margin-top:30px">Built with</h2>
+        <ul class="stack"><li>Remotion (React)</li><li>TypeScript</li><li>Three.js</li><li>Chatterbox voice clone</li><li>Kokoro TTS</li><li>faster-whisper</li><li>Python QC gate</li><li>Gemini (art + review)</li><li>YouTube Studio</li><li>Claude Code</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section">
+    <div class="container">
+      <h2>Features <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-3);font-weight:400;margin-left:8px">18 total</span></h2>
+      <div class="feature-grid"><div class="feature-group"><h3>Learn To Hobby</h3><ul><li>"The hidden science of your hobby": aquarium, coffee and sourdough so far</li><li>Each subject gets a long video plus a run of Shorts that point back to it</li><li>Scripts lock only after a source pass; one Short waited until a peer-reviewed source explained the effect</li><li>Narrated in my own cloned voice; art is checked so it never reads as made for kids</li></ul></div><div class="feature-group"><h3>Who Really Gets Paid</h3><ul><li>"The money behind everyday things": Dollar Store, Movie Theater, Airline Ticket, Concert Ticket, Costco</li><li>Receipt and slice-of-the-dollar charts built from 10-K filings and real price checks</li><li>Screen rules in code: every on-screen prop must name the sentence it illustrates, or the build fails</li><li>One Short a day, cross-posted to Instagram and Facebook as Reels with Meta's AI label</li></ul></div><div class="feature-group"><h3>Tiny Animal Time</h3><ul><li>A preschool show (ages 2–4) set in a 3D garden, built in Three.js inside Remotion</li><li>One learning goal per episode: counting, shapes, big and small, animal sounds</li><li>Real CC0 animal recordings with every license logged</li><li>Made-for-kids settings and checks applied before every upload</li></ul></div><div class="feature-group"><h3>Pipeline + ops</h3><ul><li>Strict naming convention for every video (Project: Subject: L#/S#)</li><li>Review gates plus an automated QC script that fails a video before it can be uploaded</li><li>One-page "pick" screens to choose voice takes, thumbnails and titles side by side</li><li>Episode time log (300+ rows) used to find and remove slow steps</li><li>Nightly related-video check and A/B thumbnail tests on long videos</li><li>Studio HQ dashboard plus weekly reviews with a chief-of-staff agent</li></ul></div></div>
+    </div>
+  </section>
+
+  <div class="container pager">
+    <a href="francis.html"><small>← Previous</small><span>Francis</span></a>
+    <a href="tracksprites.html" class="next"><small>Next →</small><span>TrackSprites</span></a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Justin Bates</span>
+    <a href="mailto:batesj918@gmail.com">batesj918@gmail.com</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Close">&times;</button><img alt=""></div>
+<script src="js/script.js"></script>
+</body>
+</html>

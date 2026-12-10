@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Trading Bot — Justin Bates</title>
-<meta name="description" content="A test-covered paper-trading system that turns market and disclosure signals into rule-bound trades.">
+<meta name="description" content="An unattended paper-trading system that runs a three-sleeve portfolio every weekday, behind hard risk limits and a 929-test suite.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -29,14 +29,15 @@
   <section class="project-hero">
     <div class="container">
       <a href="index.html#work" class="back-link">← All projects</a>
-      <div class="card-meta"><span class="status dev">Active Development</span><span class="category">Automation · Python</span></div>
+      <div class="card-meta"><span class="status live">Live paper trading</span><span class="category">Automation · Python</span></div>
       <h1>Trading Bot</h1>
-      <p class="lede">A test-covered paper-trading system that turns market and disclosure signals into rule-bound trades.</p>
-      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Solo: design, build</dd></div><div class="fact"><dt>Status</dt><dd>Active development</dd></div><div class="fact"><dt>Platform</dt><dd>Python · Alpaca · Robinhood</dd></div><div class="fact"><dt>Mode</dt><dd>Paper trading</dd></div></dl>
+      <p class="lede">An unattended paper-trading system that runs a three-sleeve portfolio every weekday, behind hard risk limits and a 929-test suite.</p>
+      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Solo: design, build, run</dd></div><div class="fact"><dt>Status</dt><dd>Running Mon–Fri</dd></div><div class="fact"><dt>Platform</dt><dd>Python · Alpaca paper · Task Scheduler</dd></div><div class="fact"><dt>Mode</dt><dd>Paper only; live money locked</dd></div></dl>
 
       <div class="gallery" data-gallery>
-        <div class="gallery-main"><div class="backdrop"></div><img src="assets/shots/cover-trading.jpg" alt="Representative run output"></div>
-        <p class="gallery-caption">Representative run output. There&#x27;s no UI; the system runs headless and reports by email.</p>
+        <div class="gallery-main"><div class="backdrop"></div><img src="assets/shots/cover-trading.jpg" alt="Representative morning run"></div>
+        <p class="gallery-caption">Representative morning run. There&#x27;s no UI; the system runs headless on a schedule and reports by email and a local dashboard.</p>
+      
       </div>
     </div>
   </section>
@@ -45,29 +46,29 @@
     <div class="container story">
       <div>
         <h2>The challenge</h2>
-        <p>Manually tracking trading signals and acting on them is slow and emotional. I wanted a disciplined way to test strategies, with hard limits so no impulsive call or runaway script can do damage.</p>
+        <p>Manually tracking trading signals and acting on them is slow and emotional. I wanted a disciplined way to test strategies on a real schedule, with hard limits so no impulsive call or runaway script can do damage, and an honest record before any real money is involved.</p>
         <h2 style="margin-top:26px">What I built</h2>
-        <p>It started as a single Replit script and grew, over 26+ build phases, into a test-covered <strong>paper-trading system</strong> on Alpaca. It combines options-flow data with congressional trade disclosures, submits paper-only orders and emails a daily report.</p><p>A second layer connects the official <strong>Robinhood MCP</strong> connector to a separate, dedicated cash account. There, technical indicators go to Claude as structured data, and every trade has to clear hard guardrails.</p>
+        <p>It started as a single Replit script and grew, over 30+ numbered build phases, into a scheduled <strong>paper-trading system</strong> on Alpaca. Three runs happen every weekday. The morning run plans each sleeve and sells first, then buys what the cash covers. A follow-up submits buys after the open. The evening run books P&amp;L, then builds and emails the report and updates a local dashboard.</p><p>The portfolio is split into three sleeves, each with its own pre-registered rules and loss limit: <strong>momentum</strong>, <strong>profitability</strong> (a quarterly, cap-weighted quality screen built from SEC data), and a <strong>leveraged trend</strong> sleeve, recently cut to 10% of the account. Every build item goes through a planner/builder review against a written decision register.</p>
       </div>
       <div>
         <h2>Results</h2>
-        <ul class="results"><li><strong>448 of 448 tests passing</strong>, with confirmed brokerage connectivity.</li><li><strong>Hard guardrails:</strong> a confidence threshold, a per-trade dollar cap, a buying-power check, and paper-only orders.</li><li><strong>Being hardened</strong> for always-on deployment.</li></ul>
+        <ul class="results"><li><strong>929 of 929 tests passing</strong>, with a compile check and mutation checks on risky changes.</li><li><strong>Runs unattended every weekday</strong> since October 2026, with missed runs flagged in the evening email and a one-click Run Now.</li><li><strong>Live money stays locked:</strong> the code can reach only Alpaca's paper host, and no live credentials exist.</li></ul>
         <h2 style="margin-top:30px">Built with</h2>
-        <ul class="stack"><li>Python</li><li>Alpaca API</li><li>Robinhood MCP</li><li>yfinance</li><li>Claude API</li><li>py-clob-client</li><li>pytest</li></ul>
+        <ul class="stack"><li>Python</li><li>Alpaca paper API</li><li>SQLite</li><li>SEC EDGAR data</li><li>Tiingo</li><li>pytest</li><li>Windows Task Scheduler</li><li>Claude Code + Codex</li></ul>
       </div>
     </div>
   </section>
 
   <section class="project-section">
     <div class="container">
-      <h2>Features <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-3);font-weight:400;margin-left:8px">14 total</span></h2>
-      <div class="feature-grid"><div class="feature-group"><h3>Signals + decisions</h3><ul><li>Options-flow feed combined with congressional trade disclosures (STOCK Act)</li><li>RSI, SMA and volume from yfinance, sent as structured JSON to Claude for a scored decision</li><li>Researched extra signals: congressional trackers (Capitol Trades, Quiver Quantitative), 13F institutional filings and Form 4 insider trades</li><li>Confidence scoring for every trade idea</li></ul></div><div class="feature-group"><h3>Risk controls</h3><ul><li>Paper-only order submission while strategies are proven</li><li>Confidence threshold: no trade below it</li><li>Per-trade dollar cap and buying-power check before any order</li><li>Separate, dedicated cash account for agent trading; the main account is read-only</li></ul></div><div class="feature-group"><h3>Engineering + ops</h3><ul><li>26+ numbered build phases, each verified before the next</li><li>448-test suite; confirmed brokerage connectivity</li><li>Daily report sent by email, with a dashboard pipeline in progress</li><li>Hardening underway for always-on deployment</li></ul></div><div class="feature-group"><h3>Adjacent experiments</h3><ul><li>Polymarket copy-trading bot MVP (py-clob-client SDK, Polygon) built on Replit</li><li>Evaluated correlated-market arbitrage, chosen over news arbitrage because of latency limits</li></ul></div></div>
+      <h2>Features <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-3);font-weight:400;margin-left:8px">22 total</span></h2>
+      <div class="feature-grid"><div class="feature-group"><h3>Strategy sleeves</h3><ul><li>Momentum sleeve with its own rebalance plan</li><li>Profitability sleeve rebuilt each quarter from SEC filings, the evening before the quarter starts</li><li>Leveraged trend sleeve, resized to 10% through a one-time, append-only logged transfer</li><li>Dividends and fees booked to each sleeve so the paper record reconciles</li></ul></div><div class="feature-group"><h3>Risk controls</h3><ul><li>Paper-only broker check; live trading disabled in code and config</li><li>Account daily loss limit plus a loss limit per sleeve</li><li>Pause switch that stops all trading</li><li>Orders only inside a 7:00–10:30 ET window</li><li>Idempotent order IDs, an order ledger and an overlap lock, so re-runs never double-order</li><li>Fail-closed: a partial data fetch places no orders</li></ul></div><div class="feature-group"><h3>Scheduling + ops</h3><ul><li>Three Windows tasks Monday to Friday</li><li>Morning catch-up when the laptop is unlocked late</li><li>Run Now button for a missed morning</li><li>Evening email with P&amp;L and missed-run alerts</li><li>Database backups and health checks</li></ul></div><div class="feature-group"><h3>Research + review</h3><ul><li>Backtesting, portfolio backtests and shadow replay mode</li><li>45-day paper-window review script</li><li>Written research briefs scoring new strategy ideas before any code</li><li>Decision register and planner review for every build item</li></ul></div><div class="feature-group"><h3>Earlier experiments</h3><ul><li>Options-flow and congressional-trade signals (the first version)</li><li>Polymarket copy-trading MVP (py-clob-client, Polygon)</li><li>Robinhood MCP agent account with a confidence threshold and per-trade cap, retired with Francis</li></ul></div></div>
     </div>
   </section>
 
   <div class="container pager">
-    <a href="tracksprites.html"><small>← Previous</small><span>TrackSprites</span></a>
-    <a href="pt-survival-kit.html" class="next"><small>Next →</small><span>PT Survival Kit</span></a>
+    <a href="plastic-reset.html"><small>← Previous</small><span>Plastic Reset</span></a>
+    <a href="basecamp.html" class="next"><small>Next →</small><span>Basecamp</span></a>
   </div>
 </main>
 

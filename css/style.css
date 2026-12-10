@@ -144,6 +144,7 @@ h1, h2, h3 { font-family: var(--font-heading); font-weight: 700; line-height: 1.
 .status.live { --c: var(--green); }
 .status.dev { --c: var(--amber); }
 .status.asset { --c: var(--blue); }
+.status.retired { --c: #8a9aa5; }
 .category { font-size: 0.72rem; color: var(--text-3); }
 .category::before { content: '·'; margin-right: 8px; }
 

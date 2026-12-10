@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basecamp — Justin Bates</title>
+<meta name="description" content="A campsite gear business I&#x27;m starting with a partner: smart-locker kiosks at campgrounds, plus an app where campers rent our gear, and later each other&#x27;s.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Justin Bates</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#work" class="nav-link">Work</a></li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      <li><a href="assets/Justin-Bates-Resume.pdf" class="nav-link nav-cta" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="project-hero">
+    <div class="container">
+      <a href="index.html#work" class="back-link">← All projects</a>
+      <div class="card-meta"><span class="status dev">In development</span><span class="category">Marketplace · startup</span></div>
+      <h1>Basecamp — Campsite Gear Rental</h1>
+      <p class="lede">A campsite gear business I'm starting with a partner: smart-locker kiosks at campgrounds, plus an app where campers rent our gear, and later each other's.</p>
+      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Co-founder: app + community rentals</dd></div><div class="fact"><dt>Partner</dt><dd>Kiosks + in-person</dd></div><div class="fact"><dt>Status</dt><dd>Planning and early build</dd></div><div class="fact"><dt>Stack (planned)</dt><dd>Claude Code · Replit · Stripe</dd></div></dl>
+
+      <div class="gallery" data-gallery>
+        <div class="gallery-main"><div class="backdrop"></div><img src="assets/shots/cover-basecamp.jpg" alt="Basecamp concept mockup"></div>
+        <p class="gallery-caption">Concept mockup: design direction for the kiosk and the rental app, not the shipped product.</p>
+      
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section">
+    <div class="container story">
+      <div>
+        <h2>The challenge</h2>
+        <p>Campers forget gear, or don't own it for a one-off trip, and a campground store sells only the basics if there is one at all. Meanwhile the gear people do own sits in a garage most of the year.</p>
+        <h2 style="margin-top:26px">What I'm building</h2>
+        <p>My partner is taking the in-person path: kiosks and smart lockers at campgrounds that sell supplies and rent out gear. I'm building the app side. It starts by renting out our own gear, then opens up so the community can earn from gear they already own.</p><p>The plan is deliberately lean: start with little to no capital, build the rental app myself with Claude Code, host it on Replit with Stripe payments, and take on no new paid subscriptions until the business earns them.</p>
+      </div>
+      <div>
+        <h2>Next milestones</h2>
+        <ul class="results"><li><strong>Rental app MVP:</strong> listings, booking and Stripe checkout for our own gear.</li><li><strong>Prove demand</strong> by renting our own gear before opening the marketplace.</li><li><strong>Open community listings</strong> so other campers can rent out their gear.</li></ul>
+        <h2 style="margin-top:30px">Building with</h2>
+        <ul class="stack"><li>Claude Code</li><li>Replit</li><li>Stripe</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-section">
+    <div class="container">
+      <h2>Planned features <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-3);font-weight:400;margin-left:8px">7 total</span></h2>
+      <div class="feature-grid"><div class="feature-group"><h3>Rental app</h3><ul><li>Listings for Basecamp-owned gear</li><li>Booking with Stripe payments</li><li>Built and hosted without new paid subscriptions</li></ul></div><div class="feature-group"><h3>Community marketplace</h3><ul><li>Campers list their own gear</li><li>Owners earn from gear that would otherwise sit unused</li></ul></div><div class="feature-group"><h3>Campground kiosks</h3><ul><li>Smart lockers that sell supplies and rent gear on site</li><li>Looking at a rented vending machine to start</li></ul></div></div>
+    </div>
+  </section>
+
+  <div class="container pager">
+    <a href="trading-bot.html"><small>← Previous</small><span>Trading Bot</span></a>
+    <a href="pt-survival-kit.html" class="next"><small>Next →</small><span>PT Survival Kit</span></a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Justin Bates</span>
+    <a href="mailto:batesj918@gmail.com">batesj918@gmail.com</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Close">&times;</button><img alt=""></div>
+<script src="js/script.js"></script>
+</body>
+</html>
