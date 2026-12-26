@@ -1,70 +1,141 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mid-Cities Sites | Simple websites for Bedford, Hurst &amp; Euless businesses</title>
-<meta name="description" content="Simple, fast websites for local shops in Bedford, Hurst and Euless. $350, live in a week. Built by a Bedford local.">
+<title>Mid-Cities Sites | Websites for Bedford, Hurst &amp; Euless Businesses</title>
+<meta name="description" content="Professional websites for local businesses in Bedford, Hurst and Euless, TX. See a free sample of your site first. $350 flat, live in about a week. Call (469) 645-8503.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Mid-Cities Sites","areaServed":["Bedford, TX","Hurst, TX","Euless, TX"],"telephone":"+1-469-645-8503","email":"midcitiessites@gmail.com","url":"https://batesj918.github.io/mid-cities-sites/"}</script>
 <style>
-:root{--ink:#14213d;--blue:#2f6fdb;--sun:#ffb703;--bg:#fbfaf7}
+:root{--navy:#0d1b2a;--navy2:#13263a;--gold:#c9a24a;--paper:#f7f5f0;--ink:#1a2230;--mute:#5a6474;--line:#e3ded3}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-nav{padding:18px 0;font-weight:800;font-size:20px}
-nav span{color:var(--blue)}
-.hero{padding:40px 0 56px}
-h1{font-size:clamp(32px,6vw,54px);line-height:1.08;max-width:760px}
-h1 em{font-style:normal;color:var(--blue)}
-.sub{font-size:19px;color:#3d4a63;max-width:620px;margin:18px 0 26px}
-.btn{display:inline-block;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:17px;background:var(--blue);color:#fff;margin:0 10px 10px 0}
-.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-section{padding:48px 0;border-top:1px solid #e9e5dc}
-h2{font-size:30px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 1px 3px rgba(20,33,61,.08)}
-.card h3{font-size:20px;margin-bottom:6px}
-.price{font-size:38px;font-weight:800;margin:6px 0}
-.price small{font-size:16px;font-weight:600;color:#5b6680}
-.card ul{list-style:none;margin-top:10px}
-.card li{padding:4px 0}
-.card li:before{content:"✓ ";color:var(--blue);font-weight:800}
-.feat{border:3px solid var(--sun)}
-.steps{counter-reset:s}
-.steps .card h3:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sun);margin-right:10px;font-size:16px}
-.contact{background:var(--ink);color:#fff;border-radius:20px;padding:36px;text-align:center}
-.contact p{opacity:.85;margin:8px 0 20px}
-.contact .btn{background:var(--sun);color:var(--ink)}
-footer{padding:30px 0 40px;color:#6b7590;font-size:14px;text-align:center}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;letter-spacing:-.3px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{background:var(--navy);color:#fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 24px}
+.logo{font-family:Fraunces,serif;font-size:22px;font-weight:700}
+.logo span{color:var(--gold)}
+nav a.call{text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:9px 16px;border-radius:6px;font-weight:600;font-size:15px}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#1d3a57 0%,transparent 60%),var(--navy);color:#fff;padding:72px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:var(--gold)}
+.hero h1{font-size:clamp(38px,5.6vw,62px);margin:16px 0 20px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:19px;color:#c9d3df;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:6px;font-size:16px}
+.b1{background:var(--gold);color:var(--navy)}
+.b2{border:1px solid rgba(255,255,255,.4);color:#fff}
+.assure{margin-top:22px;font-size:14px;color:#9fb0c3}
+/* phone mockup */
+.phone{width:280px;height:560px;margin:0 auto;border-radius:38px;background:#05090f;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.screen{height:100%;border-radius:28px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.s-hero{background:linear-gradient(160deg,#2b3d52,#0f1a26);color:#fff;padding:46px 18px 22px}
+.s-hero .t{font-family:Fraunces,serif;font-size:22px;line-height:1.1;margin:8px 0}
+.s-chip{display:inline-block;background:var(--gold);color:var(--navy);font-size:9px;font-weight:700;padding:3px 7px;border-radius:3px;letter-spacing:1px}
+.s-stars{font-size:11px;color:#cbd5e1}
+.s-btn{margin-top:12px;background:var(--gold);color:var(--navy);font-weight:700;font-size:12px;padding:9px;border-radius:6px;text-align:center}
+.s-body{color:var(--ink);padding:14px 16px;display:grid;gap:8px}
+.s-row{background:#fff;border-radius:8px;padding:10px 12px;font-size:11px;display:flex;justify-content:space-between;border:1px solid var(--line)}
+.s-row b{font-size:12px}
+.s-bar{margin-top:auto;background:var(--gold);color:var(--navy);text-align:center;font-weight:700;font-size:12px;padding:12px}
+section{padding:84px 0}
+h2{font-size:clamp(30px,4vw,44px);margin:10px 0 18px}
+.sub{color:var(--mute);font-size:18px;max-width:640px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.feat{border-top:2px solid var(--navy);padding-top:18px}
+.feat h3{font-size:22px;margin-bottom:8px}
+.feat p{color:var(--mute)}
+.dark{background:var(--navy);color:#fff}
+.dark .sub{color:#b5c2d1}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.step{background:var(--navy2);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:28px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Fraunces,serif;font-size:40px;color:var(--gold);display:block;margin-bottom:8px}
+.step h3{font-size:22px;margin-bottom:6px}.step p{color:#b5c2d1}
+.prices{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;margin-top:40px;align-items:stretch}
+.price{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px}
+.price.main{border:2px solid var(--navy);box-shadow:0 20px 40px rgba(13,27,42,.1)}
+.tag{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mute);font-weight:700}
+.amt{font-family:Fraunces,serif;font-size:52px;margin:6px 0}
+.amt small{font-family:Inter,sans-serif;font-size:15px;color:var(--mute);font-weight:500}
+.price ul{list-style:none;margin-top:14px}
+.price li{padding:7px 0;border-top:1px solid var(--line)}
+.price li:before{content:"✓";color:var(--gold);font-weight:800;margin-right:10px}
+.note{margin-top:18px;color:var(--mute);font-size:15px}
+.faq{max-width:780px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none}
+.faq summary:after{content:"+";float:right;color:var(--gold);font-size:22px}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin-top:10px;color:var(--mute)}
+.cta{background:var(--navy);color:#fff;border-radius:16px;padding:56px 40px;text-align:center}
+.cta p{color:#b5c2d1;margin:10px auto 26px;max-width:520px;font-size:18px}
+footer{padding:36px 0 50px;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:860px){.hero .wrap,.grid3,.steps,.prices{grid-template-columns:1fr}.hero{padding:48px 0 64px}.phone{transform:scale(.9)}nav a.call{font-size:13px;padding:8px 12px}}
 </style></head><body>
-<div class="wrap">
-<nav>Mid-Cities <span>Sites</span></nav>
-<div class="hero">
-<h1>Your customers search on their phone. <em>Make sure they find you.</em></h1>
-<p class="sub">I build simple, fast websites for shops in Bedford, Hurst and Euless. Hours, services, tap-to-call and directions, live in about a week. One flat price, no contracts.</p>
-<a class="btn" href="#contact">Get a free sample</a><a class="btn alt" href="#pricing">See pricing</a>
+<nav><div class="wrap"><div class="logo">Mid-Cities <span>Sites</span></div><a class="call" href="tel:+14696458503">(469) 645-8503</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Bedford · Hurst · Euless</div>
+<h1>A website that works as hard as <em>your shop does.</em></h1>
+<p class="lead">Professional, phone-first websites for local businesses. You see a free sample of your site before you pay anything.</p>
+<div class="btns"><a class="btn b1" href="#contact">Get your free sample</a><a class="btn b2" href="#pricing">See pricing</a></div>
+<p class="assure">$350 flat · Live in about a week · No contracts</p>
 </div>
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="s-hero"><span class="s-chip">YOUR CITY · OPEN TODAY</span><div class="t">Your business, front and center</div><div class="s-stars">★★★★★ Your Google rating</div><div class="s-btn">Tap to call</div></div>
+<div class="s-body"><div class="s-row"><b>Services</b><span>What you do</span></div><div class="s-row"><b>Hours</b><span>Always current</span></div><div class="s-row"><b>Photos</b><span>Your real shop</span></div><div class="s-row"><b>Directions</b><span>One tap</span></div></div>
+<div class="s-bar">Call now</div>
+</div></div>
+</div></header>
 
-<section><h2>What you get</h2><div class="grid">
-<div class="card"><h3>Built for phones</h3><p>Most local searches happen on a phone. Your site loads fast and has a big tap-to-call button.</p></div>
-<div class="card"><h3>Easy to find</h3><p>Hours, address and one-tap directions, matched to your Google listing.</p></div>
-<div class="card"><h3>Show off your reviews</h3><p>You've earned those stars. Your site puts them up front.</p></div>
-<div class="card"><h3>I handle the tech</h3><p>Hosting, updates and holiday hours. You just run your business.</p></div>
+<section><div class="wrap">
+<div class="eyebrow">What you get</div>
+<h2>Built to turn searches into phone calls</h2>
+<p class="sub">Most people find a local business on their phone, then call or drive over. Every site is built around that.</p>
+<div class="grid3">
+<div class="feat"><h3>Found on Google</h3><p>Page titles, business details and structured data set up so Google and AI search tools understand what you do and where you are.</p></div>
+<div class="feat"><h3>Made for phones</h3><p>Fast on any phone, with a call button always in reach, one-tap directions and your current hours.</p></div>
+<div class="feat"><h3>Your real business</h3><p>Your photos, your colors, your services and the reviews you've earned. No templates that look like every other shop.</p></div>
+</div></div></section>
+
+<section class="dark"><div class="wrap">
+<div class="eyebrow">How it works</div>
+<h2>See it first. Pay after.</h2>
+<p class="sub">No risk to you: if you don't like the sample, you owe nothing.</p>
+<div class="steps">
+<div class="step"><h3>Free sample</h3><p>Tell me your business name. I build a sample of your site from your Google listing and show it to you.</p></div>
+<div class="step"><h3>Half to start</h3><p>Like it? Pay $175, send a few photos, and I build the finished site with your edits.</p></div>
+<div class="step"><h3>Go live</h3><p>You review it, pay the other $175, and your site goes live, connected to your Google listing.</p></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="eyebrow">Pricing</div>
+<h2>One flat price. No surprises.</h2>
+<div class="prices">
+<div class="price main"><div class="tag">Website</div><div class="amt">$350 <small>one time</small></div><ul><li>Custom one-page site</li><li>Services, hours, photos, reviews</li><li>Tap-to-call and directions</li><li>Google and AI search setup</li><li>Live in about a week</li></ul></div>
+<div class="price"><div class="tag">Care plan</div><div class="amt">$25 <small>/ month</small></div><ul><li>Hosting included</li><li>Edits whenever you ask</li><li>Holiday hours and specials</li><li>Cancel anytime</li></ul></div>
+<div class="price"><div class="tag">Google listing tune-up</div><div class="amt">$100 <small>one time</small></div><ul><li>Hours, categories, services</li><li>Fresh photos added</li><li>Website linked</li><li>Review-request QR card</li></ul></div>
+</div>
+<p class="note">Your web address (like yourshop.com) is about $12 a year, in your name. I set it up for you.</p>
 </div></section>
 
-<section id="pricing"><h2>Simple pricing</h2><div class="grid">
-<div class="card feat"><h3>Starter site</h3><div class="price">$350 <small>one time</small></div><ul><li>One-page site</li><li>Services, hours, photos</li><li>Tap-to-call + directions</li><li>Live in about a week</li></ul></div>
-<div class="card"><h3>Care plan</h3><div class="price">$25 <small>/ month</small></div><ul><li>Hosting included</li><li>Changes anytime you ask</li><li>Holiday hours and specials</li><li>Cancel anytime</li></ul></div>
-<div class="card"><h3>Google listing tune-up</h3><div class="price">$100 <small>one time</small></div><ul><li>Photos and hours fixed</li><li>Website linked</li><li>Services and description</li></ul></div>
-</div><p style="margin-top:14px;color:#5b6680">Your web address (like yourshop.com) is about $12 a year and is yours to keep. I'll set it up.</p></section>
-
-<section><h2>How it works</h2><div class="grid steps">
-<div class="card"><h3>Free sample</h3><p>I make a quick sample of your site so you can see it before paying anything.</p></div>
-<div class="card"><h3>Half to start</h3><p>Like it? Pay $175 and send a few photos. I build the real thing.</p></div>
-<div class="card"><h3>Go live</h3><p>Review it, pay the other half, and your site goes live.</p></div>
+<section style="padding-top:0"><div class="wrap faq">
+<div class="eyebrow">Questions</div>
+<h2>Good to know</h2>
+<details><summary>Do I have to pay for the sample?</summary><p>No. The sample is free, and you only pay if you want the finished site.</p></details>
+<details><summary>Do I own my website?</summary><p>Yes. The web address is registered in your name, and the site is yours.</p></details>
+<details><summary>What do you need from me?</summary><p>Your business name to start. For the finished site, a few photos and any changes to your services or hours.</p></details>
+<details><summary>What if I need changes later?</summary><p>On the care plan, changes are included. Without it, small changes are quoted up front.</p></details>
+<details><summary>Who will I be working with?</summary><p>Me, Justin. I live in Bedford, and you'll have my direct number.</p></details>
 </div></section>
 
-<section id="contact"><div class="contact">
-<h2>Want a free sample of your site?</h2>
-<p>I'm Justin, a Bedford local. Call, text or email me your business name and I'll send a free sample.</p>
-<a class="btn" href="tel:+14696458503">(469) 645-8503</a> <a class="btn" href="mailto:midcitiessites@gmail.com?subject=Free%20website%20sample">midcitiessites@gmail.com</a>
-
-</div></section>
-<footer>© Mid-Cities Sites · Serving Bedford, Hurst &amp; Euless, TX</footer>
-</div></body></html>
+<section id="contact" style="padding-top:0"><div class="wrap"><div class="cta">
+<h2>Want to see your site?</h2>
+<p>Call, text or email your business name. I'll send you a free sample.</p>
+<div class="btns" style="justify-content:center"><a class="btn b1" href="tel:+14696458503">(469) 645-8503</a><a class="btn b2" href="mailto:midcitiessites@gmail.com?subject=Free%20website%20sample">midcitiessites@gmail.com</a></div>
+</div></div></section>
+<footer>© Mid-Cities Sites · Bedford, TX · Serving Bedford, Hurst &amp; Euless</footer>
+</body></html>
